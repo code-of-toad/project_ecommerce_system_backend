@@ -1,4 +1,4 @@
-# CSSU Rewards System - Backend API
+# Complex Client Rewards System - Backend API
 
 A comprehensive e-commerce rewards system backend built with Node.js and Express, featuring role-based access control, transaction management, and a points-based rewards program.
 
